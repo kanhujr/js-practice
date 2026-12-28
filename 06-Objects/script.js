@@ -60,15 +60,28 @@ const { log } = require("node:console");
 /*****************************************************/
 // Coding Challenge
 /****************************************************/
-const person = {
-  name: "Shiv",
-  address: {
-    city: "Kolkata",
-  },
-};
+// const person = {
+//   name: "Shiv",
+//   address: {
+//     city: "Kolkata",
+//   },
+// };
 
-const newPerson = structuredClone(person);
-newPerson.address.city = "Delhi";
+// const newPerson = structuredClone(person);
+// newPerson.address.city = "Delhi";
 
-console.log(person.address["city"]);
-console.log(newPerson["address"].city);
+// console.log(person.address["city"]);
+// console.log(newPerson["address"].city);
+
+/****************************************************/
+
+// const calculateCourseFee = (monthlyFee, noOfMonth, discount) => {
+//   const subTotal = monthlyFee * noOfMonth;
+//   const discountAmount = (subTotal * discount) / 100;
+
+//   const finalFee = subTotal - discountAmount;
+
+//   return finalFee;
+// };
+
+// console.log(calculateCourseFee(2000, 3, 15));
