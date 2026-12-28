@@ -1,4 +1,4 @@
-   "use strict";
+"use strict";
 
 // // Data needed for a later exercise
 // const flights =
@@ -47,13 +47,9 @@
 //   orderDelivery: function ({starterIndex = 1, mainIndex, address, time}) {
 //     console.log(`Order received! ${this.starterMenu[starterIndex]},
 //         and ${this.mainMenu[mainIndex]} will be delivered to ${address}
-//         at ${time}`);  
+//         at ${time}`);
 //   },
 // };
-
-
-
-
 
 // restaurant.orderDelivery({
 //   time: "22.30",
@@ -84,14 +80,13 @@
 // ;
 // console.log(menu);
 
-
-// Spread 
+// Spread
 
 // const arr = [1,3,...[3,4]];
 
 // //Rest, because on Left side of
 // const [a,b,...others] = [1,2,3,4,5]
-// // console.log(a,b,others); 
+// // console.log(a,b,others);
 
 // // Function
 // const add = function(...numbers){
@@ -102,7 +97,6 @@
 //     console.log(sum)
 
 //   }
-  
 
 // }
 
@@ -149,7 +143,7 @@
 
 // function display(){
 //    console.log("Learning Javascript");
-   
+
 // }
 
 // function process(callback){
@@ -171,8 +165,7 @@
 
 // function displayMessage(message){
 //    console.log(message);
-   
-   
+
 // }
 
 // function checkNumber(num, callback){
@@ -209,7 +202,7 @@
 // execute(greet);
 
 // ******************************//
-// Recursion 
+// Recursion
 // ******************************//
 
 // function count(num){
@@ -220,7 +213,11 @@
 
 //    console.log(num);
 //    count(num-1);
-   
+
 // }
 
 // count(5);
+
+// ******************************//
+// Function
+// ******************************//
