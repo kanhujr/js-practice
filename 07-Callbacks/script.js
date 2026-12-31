@@ -1,8 +1,5 @@
 "use strict";
 
-const { error } = require("node:console");
-const { resolve } = require("node:dns");
-
 // const myPromise = new Promise((resolve, reject) => {
 //   const error = false;
 
@@ -123,3 +120,43 @@ const { resolve } = require("node:dns");
 // Promise.any([p1, p2, p3])
 //   .then((value) => console.log(value))
 //   .catch((error) => console.log(error.message));
+
+// workflow function
+
+// const getAllUserEmails = async () => {
+//   const response = await fetch("https://jsonplaceholder.typicode.com/users");
+//   const jsonUserData = await response.json();
+
+//   const userEmailArray = jsonUserData.map((user) => {
+//     return user.email;
+//   });
+//   // console.log(jsonUserData);
+
+//   // console.log(userEmailArray);
+
+//   postToWebPage(userEmailArray);
+// };
+
+// const postToWebPage = (data) => {
+//   console.log(data);
+// };
+
+// getAllUserEmails();
+
+// ****************************************************
+
+// const getUser = async () => {
+//   const params = new URLSearchParams({
+//     id: 3,
+//   });
+
+//   const response = await fetch(
+//     `https://jsonplaceholder.typicode.com/posts?${params}`,
+//   );
+
+//   const userData = await response.json();
+//   console.log(userData);
+// };
+
+// getUser();
+// *********************************************************************
